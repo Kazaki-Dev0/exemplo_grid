@@ -1,0 +1,42 @@
+.parent{
+display: grid;
+grid-template-columns: repeat(12, 1fr);
+grid-template-rows: repeat(12, 1fr);
+grid-column-gap: 0px;
+grid-row-gap: 0px;
+width: 100vw;
+height: 100vh;
+margin: 0;
+gap: 10px;
+}
+
+.div1{ grid-area: 1 / 1 / 2 / 13; background-color: gray;
+display: flex;
+align-items: flex-start;
+justify-content: center;
+
+
+}
+.div2{ grid-area: 2 / 1 / 12 / 2;  background-color: rgb(1, 255, 1);
+display: flex;
+align-items: flex-start;
+justify-content: center;
+}
+.div3{ grid-area: 2 / 2 / 12 / 12; background-color: rgba(56, 198, 223, 0.849);
+display: flex;
+align-items: flex-start;
+justify-content: center;
+}
+.div4{ grid-area:  2 / 12 / 12 / 13; background-color: red;
+display: flex;
+align-items: flex-start;
+justify-content: center;
+}
+.div5{ grid-area: 12 / 1 / 13 / 13; background-color: gray;
+display: flex;
+align-items: flex-start;
+justify-content: center;
+}
+
+
+
